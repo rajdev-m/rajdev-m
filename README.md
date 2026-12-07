@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hey%2C%20I'm%20Debraj%20%F0%9F%91%8B&fontSize=50&fontAlignY=36&animation=twinkling&desc=I%20build%20Discord%20bots%20that%20actually%20work&descAlignY=58&descSize=18&fontColor=ffffff" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Hey%2C%20I'm%20Debraj%20%F0%9F%91%8B&fontSize=52&fontAlignY=36&animation=fadeIn&desc=I%20build%20Discord%20bots%20that%20actually%20work&descAlignY=58&descSize=18&fontColor=ffffff" width="100%" />
 </div>
 
 <!-- TYPING -->
@@ -12,17 +12,29 @@
 
 <br/>
 
+<!-- BADGES -->
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=rajdev-m&label=Profile+views&color=9B7FFF&style=for-the-badge" />
   &nbsp;
   <a href="https://github.com/rajdev-m?tab=followers">
     <img src="https://img.shields.io/github/followers/rajdev-m?style=for-the-badge&logo=github&color=9B7FFF&labelColor=0d1117" />
   </a>
+  &nbsp;
+  <a href="https://youtube.com/@RajDevLearn">
+    <img src="https://img.shields.io/badge/YouTube-RajDevLearn-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" />
+  </a>
 </div>
 
 <br/>
 
----
+<!-- TERMINAL -->
+<div align="center">
+  <img src="assets/terminal.svg" alt="terminal" width="700" />
+</div>
+
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 👋 Who am I
 
@@ -33,9 +45,7 @@ I'm not a "10x developer" or whatever. I'm just someone who figured out how to b
 - 💬 **Ask me about** — discord.py, bot automation, slash commands. Probably don't ask me about React lol.
 - 🎥 **I teach too** — [@RajDevLearn](https://youtube.com/@RajDevLearn) on YouTube. If I figured something out, I make a video about it.
 
-<br/>
-
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🗺️ My 2027 mindset
 
@@ -53,25 +63,20 @@ class Debraj2027:
     approach  = "fundamentals first, AI as a tool"
     mindset   = "understand > memorize"
     strategy  = "build real stuff, learn from it"
-    
+
     def on_new_problem(self, problem):
         understand_it()          # step 1 always
         use_ai_to_help()         # step 2 — smarter, not lazier
         verify_and_ship()        # step 3
 ```
 
-<br/>
-
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🛠️ Languages — honest edition
 
-| Language | Level | Notes |
-|----------|-------|-------|
-| 🐍 Python | ████████████ Main | This is my home base |
-| ➕ C++ | ████████░░░░ Intermediate | Good enough for what I need |
-| ☕ Java | ██████░░░░░░ Learning | Getting there |
-| 🔷 C# | ████░░░░░░░░ Basic | I know the fundamentals, not much more |
+<div align="center">
+  <img src="assets/skills.svg" alt="Python: main. C++: intermediate. Java: learning. C#: basics." width="700" />
+</div>
 
 <br/>
 
@@ -79,9 +84,7 @@ class Debraj2027:
   <img src="https://skillicons.dev/icons?i=python,cpp,java,cs,docker,git,github,discord&perline=8&theme=dark" />
 </p>
 
-<br/>
-
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🧩 What I actually build
 
@@ -92,9 +95,7 @@ class Debraj2027:
 | 🏗️ | **Server Systems** | Roles, perms, community tooling. The boring-but-important stuff |
 | 🧰 | **Useful Scripts** | Small tools that solve real, annoying problems |
 
-<br/>
-
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 📌 Project I'm proud of
 
@@ -108,9 +109,7 @@ class Debraj2027:
 
 `Python` · `discord.py` · `Lavalink` · `Docker` · `self-hosted`
 
-<br/>
-
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub Stats
 
@@ -128,9 +127,7 @@ class Debraj2027:
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajdev-m&theme=tokyo-night&hide_border=true&area=true&radius=12&bg_color=0d1117&color=9B7FFF&line=56d98a&point=56d98a" width="100%" />
 </p>
 
-<br/>
-
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🏆 Trophies
 
@@ -138,9 +135,7 @@ class Debraj2027:
   <img src="https://github-profile-trophy.vercel.app/?username=rajdev-m&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" />
 </p>
 
-<br/>
-
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🐍 Contribution Snake
 
@@ -152,9 +147,23 @@ class Debraj2027:
   </picture>
 </p>
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
----
+## 📬 Find me
+
+<div align="center">
+  <a href="https://deb.raj-8a3.workers.dev">
+    <img src="https://img.shields.io/badge/Website-deb.raj--8a3.workers.dev-9B7FFF?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=0d1117" />
+  </a>
+  <a href="https://youtube.com/@RajDevLearn">
+    <img src="https://img.shields.io/badge/YouTube-@RajDevLearn-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" />
+  </a>
+  <a href="https://instagram.com/deb.raj_0007">
+    <img src="https://img.shields.io/badge/Instagram-deb.raj__0007-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" />
+  </a>
+</div>
+
+<br/>
 
 <div align="center">
   <sub><b>Still learning. Still building. That's the plan. 🚀</b></sub>
