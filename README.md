@@ -27,14 +27,7 @@
 
 <br/>
 
-<!-- TERMINAL -->
-<div align="center">
-  <img src="assets/terminal.svg" alt="terminal" width="700" />
-</div>
-
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 ## 👋 Who am I
 
@@ -45,7 +38,11 @@ I'm not a "10x developer" or whatever. I'm just someone who figured out how to b
 - 💬 **Ask me about** — discord.py, bot automation, slash commands. Probably don't ask me about React lol.
 - 🎥 **I teach too** — [@RajDevLearn](https://youtube.com/@RajDevLearn) on YouTube. If I figured something out, I make a video about it.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1200&color=56D98A&center=true&vCenter=true&width=520&height=30&lines=%24+whoami+%E2%86%92+debraj;%24+cat+now.txt+%E2%86%92+building+bots%2C+learning+deployment;%24+status+%E2%86%92+still+learning.+still+building." alt="terminal typing" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 ## 🗺️ My 2027 mindset
 
@@ -70,13 +67,16 @@ class Debraj2027:
         verify_and_ship()        # step 3
 ```
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 ## 🛠️ Languages — honest edition
 
-<div align="center">
-  <img src="assets/skills.svg" alt="Python: main. C++: intermediate. Java: learning. C#: basics." width="700" />
-</div>
+| Language | Level | Notes |
+|----------|-------|-------|
+| 🐍 Python | ████████████ Main | This is my home base |
+| ➕ C++ | ████████░░░░ Intermediate | Good enough for what I need |
+| ☕ Java | ██████░░░░░░ Learning | Getting there |
+| 🔷 C# | ████░░░░░░░░ Basic | I know the fundamentals, not much more |
 
 <br/>
 
@@ -84,7 +84,7 @@ class Debraj2027:
   <img src="https://skillicons.dev/icons?i=python,cpp,java,cs,docker,git,github,discord&perline=8&theme=dark" />
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 ## 🧩 What I actually build
 
@@ -95,7 +95,7 @@ class Debraj2027:
 | 🏗️ | **Server Systems** | Roles, perms, community tooling. The boring-but-important stuff |
 | 🧰 | **Useful Scripts** | Small tools that solve real, annoying problems |
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 ## 📌 Project I'm proud of
 
@@ -109,7 +109,7 @@ class Debraj2027:
 
 `Python` · `discord.py` · `Lavalink` · `Docker` · `self-hosted`
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 ## 📊 GitHub Stats
 
@@ -127,7 +127,7 @@ class Debraj2027:
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajdev-m&theme=tokyo-night&hide_border=true&area=true&radius=12&bg_color=0d1117&color=9B7FFF&line=56d98a&point=56d98a" width="100%" />
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 ## 🏆 Trophies
 
@@ -135,7 +135,7 @@ class Debraj2027:
   <img src="https://github-profile-trophy.vercel.app/?username=rajdev-m&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" />
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 ## 🐍 Contribution Snake
 
@@ -147,7 +147,7 @@ class Debraj2027:
   </picture>
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 ## 📬 Find me
 
